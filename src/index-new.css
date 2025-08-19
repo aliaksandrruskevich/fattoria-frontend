@@ -1,0 +1,14 @@
+body {
+  background-image: url('C:/Users/user/Downloads/ого.png'); /* Указан путь к изображению */
+  background-size: cover;
+  background-position: center;
+  color: #fff; /* Цвет текста */
+}
+
+.header {
+  background-color: rgba(106, 13, 173, 0.8); /* Полупрозрачный фиолетовый */
+}
+
+.section {
+  background-color: rgba(138, 43, 226, 0.8); /* Полупрозрачный синий */
+}
